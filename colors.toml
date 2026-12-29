@@ -1,0 +1,42 @@
+# Solaris Eclipse — Space Opera Theme for Omarchy (Quattro / 4.5+)
+# Obsidian Void x Hyperion Cyan x Supernova Crimson x Solar Gold
+
+mode = "dark"
+
+accent = "#38e8ff"
+selection = "#1e2a4a"
+muted = "#4a5578"
+
+splash_background = "#04060b"
+splash_foreground = "#e4ecfc"
+splash_accent = "#38e8ff"
+splash_error = "#ff3b5c"
+
+selection_background = "#1e2a4a"
+selection_foreground = "#f4f8ff"
+
+background = "#0a0d16"
+dark_background = "#070910"
+darker_background = "#04060b"
+lighter_background = "#141928"
+
+foreground = "#d8e2f5"
+dark_foreground = "#687494"
+light_foreground = "#e4ecfc"
+bright_foreground = "#f4f8ff"
+
+red = "#f0445e"
+yellow = "#f2b84b"
+orange = "#f57c42"
+green = "#3ad69c"
+cyan = "#38e8ff"
+blue = "#579bff"
+magenta = "#c678ff"
+brown = "#8c5a3c"
+
+bright_red = "#ff5e78"
+bright_yellow = "#ffd166"
+bright_green = "#63f0ba"
+bright_cyan = "#78f4ff"
+bright_blue = "#82b7ff"
+bright_magenta = "#dca0ff"
